@@ -1,0 +1,14 @@
+{
+  "name": "Vridhashraya — Pension help by voice",
+  "short_name": "Vridhashraya",
+  "description": "Voice-first help for senior citizens to apply for pensions and government schemes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFCF6",
+  "theme_color": "#FF9933",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
